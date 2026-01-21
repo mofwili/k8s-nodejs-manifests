@@ -1,0 +1,19 @@
+#@data/values
+---
+name: "k8s-nodejs-backendapi"
+namespace: "production"
+replicas: 3
+version: "v1.0.0"
+image: "vatoscripts/k8s-nodejs-backendapi:v1.0.0"
+env:
+  - name: NODE_ENV
+    value: "production"
+  - name: PORT
+    value: "3000"
+resources:
+  requests:
+    cpu: "250m"
+    memory: "512Mi"
+  limits:
+    cpu: "500m"
+    memory: "1Gi"
